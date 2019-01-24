@@ -18,3 +18,39 @@ These were for the cooperative play and puzzle solving
 * Portal 1 & 2
 
 ### Location
+Another thing we looked into was the location of setting for the game. We came up with a bunch of ideas, and have decided on strong contenders, eliminated weak choices, and still reviewing others.
+
+**Strong Contenders**
+* House           
+* Orphanage 
+* Church
+* Asylum
+* Farm House
+* Mansion
+* Lab
+
+**Eliminated**
+* Hospital
+* Hotel
+* Sub/Boat
+* Manor
+* Bar
+* Mall
+* Disco
+* Army Base
+* Office Building
+
+**Reviewing**
+* Train
+* Bomb Shelter
+* Police Station
+* School
+* Library
+* College
+* Roof Top
+* Plane
+* Trailer
+* Ambulance
+* Junkyard
+* Warehouse
+* Golden Arch Fast-food Restaurant 
