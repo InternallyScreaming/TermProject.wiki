@@ -4,6 +4,9 @@ The challenge that was given by the professor was to create an educational game 
 This week, I wanted for us to brainstorm as many ideas as possible which are found organized, down below.
 
 ## Ideas
+### User Interaction
+The game will be involve two players.  The first player will be tasked with escaping the room while the second player will be the outside help for the first player.  The first player will be on a computer either controlling the game with mouse & keyboard or Oculus controllers.  The second player will be interacting with their smartphone.
+
 
 ### Inspiration
 These are some games that came to mind when looking for inspiration for our game.
