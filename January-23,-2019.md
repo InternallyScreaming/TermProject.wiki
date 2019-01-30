@@ -1,4 +1,3 @@
-# January 23, 2019 - Post
 The challenge that was given by the professor was to create an educational game in WebVR.  Instead of teaching the player on a topic, our team decided to focus on training their cognitive skills.  We were all drawn to the idea of a horror escape room style of game as this could be very manageable and also can be further expanded.  This game would be a cooperative 2 player game.
 
 This week, I wanted for us to brainstorm as many ideas as possible which are found organized, down below.
